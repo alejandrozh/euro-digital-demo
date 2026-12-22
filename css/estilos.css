@@ -144,7 +144,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 .scr:has(.eh){--tint:#f5f0e6}.scr:has(.eh) .body>.quick{margin:var(--s1) 0 var(--s3)}.scr:has(.eh) .body>.list,.scr:has(.eh) .vac{margin-bottom:var(--s3)}
 .vac{display:grid;justify-items:center;text-align:center;gap:var(--s1);background:var(--lime);border-radius:var(--r);padding:var(--s3)}.vac .ic{width:32px;height:32px}.vac b{font-weight:600}.vac p{margin:0;font-size:15px;color:var(--txt2)}
 .sim2 .ln{min-height:44px;margin-top:4px}.sim2 b{font-weight:600}
-.scr:has(.hb) .li:has(.ed){margin:0 calc(-1*var(--s1));padding:var(--s1);width:auto;border-radius:12px;background:var(--lime);border-top-color:transparent}
+.scr:has(.hb) .li .ii.ed{background:var(--tint);color:var(--txt)}
 @media(prefers-reduced-motion:no-preference){.in2 .el i{animation:gx .7s .3s ease-out both;transform-origin:left}.in2 .es .ii{animation:po .45s .1s cubic-bezier(.2,1.5,.4,1) both}}
 #demo #dn{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#demo #sim{background:var(--lim,#d8fd8a);color:#171717;text-decoration:none;border-radius:16px;min-height:32px;padding:0 14px;font-size:15px}#demo #sim[hidden]{display:none}
 #ph>.noti{z-index:7;width:auto;cursor:pointer}#ph>.noti .ii{background:var(--onacc);color:var(--acc)}
@@ -175,6 +175,12 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 .phone,#demo,#menu{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}.phone button,.phone input,#demo button,#menu button{font-family:inherit}
 .scr h3{letter-spacing:-.02em}.ii .ic,.quick .ic{width:24px;height:24px}
 body{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}.phone [data-up],.phone .amt,.phone .imp input,.phone b,.phone .cod i{font-variant-numeric:normal}.li>.ic{width:20px;height:20px}
+.scr .bce{background:#f3f3f3;border-radius:12px;padding:var(--s2);align-items:center}.bce img{width:32px}.bce .ii{width:32px;height:32px;background:#fff}.bce .ii .ic{width:20px;height:20px}
+.seg{flex-wrap:nowrap;max-width:100%}@media(max-width:400px){.seg button{padding:0 12px;font-size:15px}}
+/* Barra del limite: recipiente con borde que se llena */
+.scr .el{height:18px;border-radius:9px;border:1.5px solid var(--onacc);background:#ffffff80;padding:3px;margin:var(--s3) var(--s3) 0}.scr .el i{border-radius:5px;min-width:0}
+.lm{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:4px var(--s3) 0;font-size:15px}.lm b{font-weight:600}.lm button{display:flex;align-items:center;gap:4px;min-height:32px;border:0;background:none;color:inherit;padding:0;white-space:nowrap}.lm .ic{width:20px;height:20px}
+.scr .eh{padding-bottom:var(--s2)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
