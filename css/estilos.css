@@ -235,6 +235,15 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .sug[aria-pressed=true] .us{text-decoration:none}
 /* Cabecera de la cuenta: esquinas 32 */
 .scr .eh{border-radius:0 0 32px 32px;padding-bottom:var(--s3)}
+/* Cards explicativas seguidas, a 16 como el resto */
+.scr.rec .body>.fichas{gap:var(--s2)}
+.bs .info .fld{margin:0 0 var(--s2)}.bs .info .fld span{font-size:16px;color:#66615a}
+/* Iconos de la cabecera con su nombre debajo */
+.ib:has(small){display:grid;place-items:center;align-content:center;gap:1px;width:48px;height:48px;padding:0}.ib small{font-size:12px;line-height:14px;font-weight:400}
+/* Sello del BCE a 16 de la configuracion */
+.scr.ini .body>.list:has(+.bce){margin-bottom:0}.scr.ini .body>.bce{margin-top:var(--s2)}
+.scr :is(.ab .r,.hr)>.ib:last-child:has(small){margin-right:6px}
+.dot:has(small)::after{transform:translate(4px,-4px)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
