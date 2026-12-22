@@ -246,6 +246,7 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .dot:has(small)::after{transform:translate(4px,-4px)}
 /* Cabecera de los recorridos con mas aire; el paso, separado de la ayuda */
 .scr.rec:not(.ini) .ab{min-height:64px;padding-block:var(--s1)}.scr.rec .ab .r{gap:12px}.scr.rec .ab .r>span{color:#6e6860}.scr.rec .prog{padding-top:var(--s1)}
+.scr.rec .body>h3+.list{margin-top:var(--s2)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
