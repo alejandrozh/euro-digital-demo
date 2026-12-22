@@ -148,6 +148,9 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 @media(prefers-reduced-motion:no-preference){.in2 .el i{animation:gx .7s .3s ease-out both;transform-origin:left}.in2 .es .ii{animation:po .45s .1s cubic-bezier(.2,1.5,.4,1) both}}
 #demo #dn{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#demo #sim{background:var(--lim,#d9ff8a);color:#16161d;text-decoration:none;border-radius:16px;min-height:32px;padding:0 14px;font-size:14px}#demo #sim[hidden]{display:none}
 #ph>.noti{z-index:7;width:auto;cursor:pointer}#ph>.noti .ii{background:var(--onacc);color:var(--acc)}
+
+.scr .ya{display:flex;align-items:center;gap:var(--s1);margin:0 0 var(--s2);font-size:14px}.ya .ic{width:20px;height:20px;flex:none}
+.bce{display:flex;align-items:center;gap:var(--s2);background:var(--lime);border-radius:12px;padding:var(--s2);margin:var(--s3) 0 var(--s1)}.bce .ii{background:var(--pri);color:var(--acc);flex:none}.bce .lt{display:grid;gap:4px}.bce b{font-weight:600}.bce small{color:var(--txt2);font-size:14px;line-height:1.4}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
