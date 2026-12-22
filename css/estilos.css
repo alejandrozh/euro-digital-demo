@@ -147,6 +147,8 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 .sim2 .ln{min-height:44px;margin-top:4px}.sim2 b{font-weight:600}
 .scr:has(.hb) .li:has(.ed){margin:0 calc(-1*var(--s1));padding:var(--s1);width:auto;border-radius:12px;background:var(--lime);border-top-color:transparent}
 @media(prefers-reduced-motion:no-preference){.in2 .mos i{animation:mo .5s calc(.1s + var(--d)) cubic-bezier(.2,1.4,.4,1) both}@keyframes mo{from{transform:translate(24px,-16px) scale(.2);opacity:0}}.in2 .el i{animation:gx .7s .3s ease-out both;transform-origin:left}.in2 .es .ii{animation:po .45s .1s cubic-bezier(.2,1.5,.4,1) both}}
+#demo #dn{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#demo #sim{background:var(--lim,#d9ff8a);color:#16161d;text-decoration:none;border-radius:16px;min-height:32px;padding:0 14px;font-size:14px}#demo #sim[hidden]{display:none}
+#ph>.noti{z-index:7;width:auto;cursor:pointer}#ph>.noti .ii{background:var(--onacc);color:var(--acc)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
