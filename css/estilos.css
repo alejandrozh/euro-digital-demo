@@ -116,6 +116,15 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 .switch.just:checked::after{animation:on .26s cubic-bezier(.2,1.3,.4,1)}@keyframes on{from{left:6px;top:6px;width:16px;height:16px;background:#73738a}}.switch.just:not(:checked)::after{animation:off .22s ease-out}@keyframes off{from{left:22px;top:2px;width:24px;height:24px;background:var(--acc)}}
 .pop{animation:po .45s cubic-bezier(.2,1.7,.4,1) both}}
 .li>.ic{margin:0 -8px 0 -8px}.hero,.hero.good{margin-top:var(--s2)!important}
+/* Modal de huella, con aspecto de sistema: azul suave, distinto de la marca */
+.bs{position:absolute;inset:0;z-index:6;display:flex;align-items:flex-end;background:#0f11195c;--az:#5b93ff}.bs>div{width:100%;max-width:480px;margin:auto auto 0;background:#fff;border-radius:28px 28px 0 0;padding:var(--s1) var(--s3) var(--s3);text-align:center;outline:0}
+.bs .hd{width:32px;height:4px;border-radius:2px;background:#cdd1dc;margin:0 auto var(--s3)}.bs h4{font-size:20px;margin:0 0 var(--s1)}.bs p{margin:0;color:var(--txt2);min-height:24px}
+.fpz{position:relative;width:120px;height:120px;margin:var(--s4) auto;border-radius:50%;background:#eef4ff;display:grid;place-items:center}.fpz .ic{position:absolute;inset:20px;width:80px;height:80px;color:#c6d3ee}.fpz .az{color:var(--az);clip-path:inset(100% 0 0 0)}.fpz .ok2{inset:28px;width:64px;height:64px;color:#fff;opacity:0}
+.scan .az{animation:fz 1.25s cubic-bezier(.45,.1,.4,1) both}@keyframes fz{to{clip-path:inset(0)}}.done .az{clip-path:none;opacity:0}.done .fpz{background:var(--az)}.done .gr{opacity:0}.done .ok2{opacity:1}
+.ln{border:0;background:none;padding:0;min-height:0;font:inherit;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:3px}.ck label{cursor:pointer}
+@media(prefers-reduced-motion:no-preference){.bs{animation:fa .25s both}.bs>div{animation:su .38s cubic-bezier(.2,.9,.2,1) both}@keyframes su{from{transform:translateY(100%)}}.bs.out{animation:fo .22s both}.bs.out>div{animation:sd .22s ease-in both}@keyframes fo{to{opacity:0}}@keyframes sd{to{transform:translateY(100%)}}
+.scan .fpz::before,.scan .fpz::after{content:'';position:absolute;inset:0;border-radius:50%;border:2px solid var(--az);animation:on2 1.3s ease-out infinite}.scan .fpz::after{animation-delay:.45s}@keyframes on2{from{opacity:.5}to{transform:scale(1.45);opacity:0}}
+.fpz,.fpz .ic{transition:background-color .25s,opacity .2s}.done .fpz{animation:pc2 .4s cubic-bezier(.2,1.6,.4,1)}@keyframes pc2{from{transform:scale(.86)}}.done .ok2 path{animation:tk .35s .1s ease-out both}}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
