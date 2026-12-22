@@ -155,6 +155,8 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 .vac,.bce{background:none;border:1px solid var(--out)}.bce{border-radius:var(--r)}.bce .ii{background:var(--pri);color:#fff;width:48px;height:48px}.bce .ii .ic{width:28px;height:28px}
 #menu{background:#fff;color:#16161d}#menu h2{margin-bottom:16px}#menu .avp{margin:24px 0 0;padding-top:16px;border-top:1px solid #d9d9e0;font-size:14px;line-height:1.45;color:#4b4b57}#menu .avp b{display:block;color:#16161d;font-weight:600}#menu :focus-visible{outline:2px solid #16161d;outline-offset:2px}
 #demo #dn{line-height:1.25}#demo #dn::before{content:'Prototipo';display:block;font-size:12px;opacity:.75}
+.bce img{flex:none;width:64px;height:auto}
+.bce{border:0;padding:0 var(--s2);align-items:flex-start}.bce img{width:40px}.bce .ii{width:40px;height:40px;background:var(--tint,#ececef);color:var(--txt)}.bce .ii .ic{width:24px;height:24px}.bce b{font-size:14px}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
