@@ -220,6 +220,11 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .scr .body>.q4{grid-template-columns:repeat(4,minmax(0,76px));justify-content:center;gap:var(--s1)}
 /* Home y cuenta: mismo lenguaje que los recorridos */
 .scr.rec.ini{--tint:#f5f0e6}.ini .hb{background:#f7f3ea}.ini .quick span{background:#fff}.scr.ini .vac,.scr.ini .bce{background:#fff;border-color:transparent}
+/* Aire de las secciones: 24 sobre el titulo tras la card, 16 hasta su card */
+.scr.ini .body>.sec{margin-bottom:0}.scr.ini .body>.sec h3{line-height:24px}.scr.ini .body>.card{margin-bottom:14px}.scr.ini .body>.q4{margin-bottom:var(--s3)}.scr.ini .body>.sec+.list{margin-top:6px}
+/* Entre cards seguidas, 16. Al aceptar, solo cambia la casilla */
+.scr.rec .body>.list:has(+details){margin-bottom:0}.scr.rec .body>.list+details{margin:var(--s2) 0}.scr.rec .body>details+.ck{margin-top:0}.scr.rec .body>details summary{min-height:56px}
+.scr.rec .ck.caja:has(:checked){border-color:transparent}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
