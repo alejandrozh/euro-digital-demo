@@ -189,6 +189,29 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 /* Puntos explicativos: icono arriba, junto al titulo. Las filas de cuentas y ajustes siguen centradas */
 .list:not(.line)>.li,.scr .bce{align-items:flex-start}.list:not(.line)>.li .lt{min-height:40px;align-content:center}.list:not(.line)>.li>.le,.list:not(.line)>.li>.ic{align-self:center}
 .scr .opt .lt{gap:2px}.scr .opt .lt>span:first-child{font-weight:500}.scr .opt .lt>small{font-size:16px;line-height:1.4;color:#66615a}
+
+/* Traer el euro digital de otro banco. Bancos inventados */
+[data-ot]{--ot:#1f4fd8}[data-ot="1"]{--ot:#6b3fc4}[data-ot="2"]{--ot:#b5392b}[data-ot="3"]{--ot:#0b6e6a}
+.pt{width:40px;height:40px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--ot);color:#fff;font-weight:600;font-size:18px}.nada{margin:0;padding:var(--s2) 0;color:#66615a}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.busca{display:flex;align-items:center;gap:var(--s1);border:1.5px solid #8a857b;border-radius:12px;min-height:56px;padding:0 var(--s2);margin:var(--s2) 0}.busca:focus-within{border-color:var(--pri);box-shadow:0 0 0 1px var(--pri)}.busca .ic{width:24px;height:24px;flex:none}.busca input{flex:1;min-width:0;border:0;outline:0;background:none;color:inherit;font:inherit;min-height:52px}
+.otb{display:flex;align-items:center;gap:12px;background:var(--ot);color:#fff;min-height:64px;padding:0 var(--s3);flex:none}.otb i{width:32px;height:32px;border-radius:8px;background:#fff;color:var(--ot);display:grid;place-items:center;font-style:normal;font-weight:700}.otb b{font-size:18px;font-weight:600}
+.scr:has(.otb){--pri:#1f4fd8;--tint:#eef1f6;--acc:#fff}.scr:has(.otb[data-ot="1"]){--pri:#6b3fc4}.scr:has(.otb[data-ot="2"]){--pri:#b5392b}.scr:has(.otb[data-ot="3"]){--pri:#0b6e6a}.scr:has(.otb) .ii.ed{background:var(--tint);color:var(--txt)}.scr:has(.otb) h3,.scr:has(.otb) .b{font-family:Figtree,system-ui,sans-serif}
+.viaje{display:flex;align-items:center;justify-content:center;gap:var(--s2);margin:var(--s4) 0 var(--s3)}.viaje .pt{width:72px;height:72px;font-size:30px}.viaje .yo{background:var(--acc);color:var(--onacc)}.viaje .yo .ic{width:40px;height:40px}.via{display:flex;gap:10px}.via i{width:8px;height:8px;border-radius:2px;background:var(--pri)}
+.hitos{list-style:none;padding:0;margin:var(--s3) auto;display:grid;gap:var(--s2);width:max-content;max-width:100%}.hitos li{display:flex;align-items:center;gap:12px}.hitos .ic{width:24px;height:24px;flex:none;border-radius:50%;background:var(--acc);color:var(--onacc);padding:4px;box-sizing:border-box}
+@media(prefers-reduced-motion:no-preference){.via i{animation:vj 1.1s ease-in-out infinite}.via i:nth-child(2){animation-delay:.14s}.via i:nth-child(3){animation-delay:.28s}.via i:nth-child(4){animation-delay:.42s}.via i:nth-child(5){animation-delay:.56s}@keyframes vj{0%,70%,100%{opacity:.2;transform:none}35%{opacity:1;transform:translateX(5px) scale(1.25)}}.in2 .hitos li{animation:hi .45s .5s both}.in2 .hitos li:nth-child(2){animation-delay:1.8s}.in2 .hitos li:nth-child(3){animation-delay:3.1s}@keyframes hi{from{opacity:.0;transform:translateY(8px)}}}
+/* Margen lateral de la pantalla: 16. Las tarjetas ya llevan el suyo dentro */
+.phone{--lat:16px}.scr .ab{padding:4px 4px 4px var(--lat)}.scr .ab:has(>.ib){padding-left:4px}.scr .ab .r:not(:has(.ib)){padding-right:12px}.scr .prog{padding-inline:var(--lat)}.scr .body{padding-inline:var(--lat)}.scr .foot{padding-inline:var(--lat)}.scr .hb{padding-inline:var(--lat) 4px}.scr .es,.scr .lm,.scr .otb{padding-inline:var(--lat)}.scr .el{margin-inline:var(--lat)}
+/* Recorridos: fondo arena claro y cards blancas sin borde. Home, cuenta y el otro banco siguen en blanco */
+.scr.rec{background:#f7f3ea;--tint:var(--lime)}
+.scr.rec :is(.body>.list,.body>details,.opt,.ck.caja,.chs button,.busca,.tf){background:#fff;border-color:transparent;border-radius:var(--r)}
+.scr.rec .body>.list:not(.line):not(.fichas){padding:var(--s1) var(--s2)}
+.scr.rec .body>.fichas{background:none;gap:var(--s1)}.fichas>.li{background:#fff;border-radius:var(--r);padding:var(--s2)}
+.scr.rec .body>details{padding:0 var(--s2)}
+.scr.rec .foot{border-top-color:transparent}
+.scr.rec :is(.opt:has(:checked),.ck.caja:has(:checked),.chs [aria-pressed=true]){border-color:var(--pri)}
+.scr.rec .ck.caja.mal{border-color:var(--warn)}.scr.rec :is(.tf,.busca){border-color:#8a857b;border-radius:12px}.scr.rec .prog i:not(.on){background:#e2dbcb}
+.phone .scr.rec :is(.tf,.busca){border-color:#8a857b;border-radius:12px}.phone .scr.rec .tel.mal .tf{border-color:var(--warn)}
+.phone .scr.rec .foot{border-top-color:#e6dfd0}.phone .scr.rec .chs button{border-radius:24px}.body>h3+.fichas{margin-top:var(--s2)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
