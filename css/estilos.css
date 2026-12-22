@@ -213,7 +213,7 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .phone .scr.rec :is(.tf,.busca){border-color:#8a857b;border-radius:12px}.phone .scr.rec .tel.mal .tf{border-color:var(--warn)}
 .phone .scr.rec .foot{border-top-color:#e6dfd0}.phone .scr.rec .chs button{border-radius:24px}.body>h3+.fichas{margin-top:var(--s2)}
 /* Logo pequeno del euro digital en la cabecera de los recorridos */
-.lg{width:32px;height:32px;flex:none;border-radius:50%;background:var(--onacc);color:var(--acc);display:grid;place-items:center;margin-right:var(--s1)}.lg .ic{width:20px;height:20px}
+.lg{flex:none;color:var(--txt);display:grid;margin-right:2px}.lg .ic{width:24px;height:24px}
 /* Ayuda */
 .faq{display:grid;gap:var(--s1);margin:var(--s3) 0 var(--s4)}.scr.rec .faq details{background:#fff;border:0;border-radius:var(--r);padding:0 var(--s2);margin:0}.faq summary{min-height:56px;gap:var(--s2)}.faq details p{margin:0;padding:0 0 var(--s2)}.faq+h4{margin:0 0 var(--s2)}
 /* Accesos rapidos: centrados y mas juntos */
@@ -229,6 +229,12 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .scr.rec .list.line{padding-block:0}.scr.rec .list.line>.li{padding-block:var(--s2)}
 /* Puntos explicativos dentro de una card: misma linea fina que las demas filas */
 .scr.rec .body>.list:not(.line):not(.fichas){padding-block:0;gap:0}.scr.rec .body>.list:not(.line):not(.fichas)>.li{padding-block:var(--s2)}.scr.rec .body>.list:not(.line):not(.fichas)>.li+.li{border-top:1px solid #e6e6f0}
+/* Enlace con icono de informacion y su modal */
+.inf{display:flex;align-items:center;gap:var(--s1);min-height:44px;border:0;background:none;color:inherit;font:inherit;font-weight:500;padding:0;margin:var(--s1) 0;text-decoration:underline;text-underline-offset:3px}.inf .ic{width:20px;height:20px;flex:none}.scr.rec .body>.list:has(+.inf){margin-bottom:0}
+.bs>.info{text-align:left;padding-inline:var(--s2)}.bs .info p{color:var(--txt);margin:0 0 var(--s2);line-height:1.45}.bs .info h4{margin-bottom:var(--s2)}.bs .info p b{font-weight:600}.bs .info .b{margin-top:var(--s1)}
+.sug[aria-pressed=true] .us{text-decoration:none}
+/* Cabecera de la cuenta: esquinas 32 */
+.scr .eh{border-radius:0 0 32px 32px;padding-bottom:var(--s3)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
