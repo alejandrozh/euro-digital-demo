@@ -181,6 +181,11 @@ body{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}.phone [data-up
 .scr .el{height:18px;border-radius:9px;border:1.5px solid var(--onacc);background:#ffffff80;padding:3px;margin:var(--s3) var(--s3) 0}.scr .el i{border-radius:5px;min-width:0}
 .lm{display:flex;justify-content:space-between;align-items:center;gap:var(--s2);padding:4px var(--s3) 0;font-size:15px}.lm b{font-weight:600}.lm button{display:flex;align-items:center;gap:4px;min-height:32px;border:0;background:none;color:inherit;padding:0;white-space:nowrap}.lm .ic{width:20px;height:20px}
 .scr .eh{padding-bottom:var(--s2)}
+/* Haffer en titulos, importes grandes y botones; el resto en Figtree */
+.phone,#demo,#menu,body{font-family:Figtree,system-ui,sans-serif}
+h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos button,#menu h2,#open,.seg button,.amt,.tt>b,.imp,#sim,.din .tt{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}
+/* Filas: mismo tamano, titulo en medium y explicacion en normal y mas clara */
+.scr .li .lt>span:first-child{font-weight:500}.scr .li .lt>small{font-size:16px;line-height:1.4;font-weight:400;color:#66615a}.scr .li .lt{gap:2px}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
