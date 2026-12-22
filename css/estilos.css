@@ -186,6 +186,8 @@ body{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}.phone [data-up
 h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos button,#menu h2,#open,.seg button,.amt,.tt>b,.imp,#sim,.din .tt{font-family:"Haffer Prototypo",Figtree,system-ui,sans-serif}
 /* Filas: mismo tamano, titulo en medium y explicacion en normal y mas clara */
 .scr .li .lt>span:first-child{font-weight:500}.scr .li .lt>small{font-size:16px;line-height:1.4;font-weight:400;color:#66615a}.scr .li .lt{gap:2px}
+/* Puntos explicativos: icono arriba, junto al titulo. Las filas de cuentas y ajustes siguen centradas */
+.list:not(.line)>.li,.scr .bce{align-items:flex-start}.list:not(.line)>.li .lt{min-height:40px;align-content:center}.list:not(.line)>.li>.le,.list:not(.line)>.li>.ic{align-self:center}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
