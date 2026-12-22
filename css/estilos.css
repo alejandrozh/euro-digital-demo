@@ -224,7 +224,11 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .scr.ini .body>.sec{margin-bottom:0}.scr.ini .body>.sec h3{line-height:24px}.scr.ini .body>.card{margin-bottom:14px}.scr.ini .body>.q4{margin-bottom:var(--s3)}.scr.ini .body>.sec+.list{margin-top:6px}
 /* Entre cards seguidas, 16. Al aceptar, solo cambia la casilla */
 .scr.rec .body>.list:has(+details){margin-bottom:0}.scr.rec .body>.list+details{margin:var(--s2) 0}.scr.rec .body>details+.ck{margin-top:0}.scr.rec .body>details summary{min-height:56px}
-.scr.rec .ck.caja:has(:checked){border-color:transparent}
+.scr.rec .ck.caja:has(:checked){border-color:transparent;box-shadow:none}
+/* Filas con mas aire: 16 arriba y abajo */
+.scr.rec .list.line{padding-block:0}.scr.rec .list.line>.li{padding-block:var(--s2)}
+/* Puntos explicativos dentro de una card: misma linea fina que las demas filas */
+.scr.rec .body>.list:not(.line):not(.fichas){padding-block:0;gap:0}.scr.rec .body>.list:not(.line):not(.fichas)>.li{padding-block:var(--s2)}.scr.rec .body>.list:not(.line):not(.fichas)>.li+.li{border-top:1px solid #e6e6f0}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
