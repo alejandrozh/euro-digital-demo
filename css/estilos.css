@@ -212,8 +212,14 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .scr.rec .ck.caja.mal{border-color:var(--warn)}.scr.rec :is(.tf,.busca){border-color:#8a857b;border-radius:12px}.scr.rec .prog i:not(.on){background:#e2dbcb}
 .phone .scr.rec :is(.tf,.busca){border-color:#8a857b;border-radius:12px}.phone .scr.rec .tel.mal .tf{border-color:var(--warn)}
 .phone .scr.rec .foot{border-top-color:#e6dfd0}.phone .scr.rec .chs button{border-radius:24px}.body>h3+.fichas{margin-top:var(--s2)}
-/* Filas de las cards un par de pixeles mas juntas */
-.scr .line .li .lt{gap:0}.scr .line .li{min-height:60px;padding-block:6px}
+/* Logo pequeno del euro digital en la cabecera de los recorridos */
+.lg{width:32px;height:32px;flex:none;border-radius:50%;background:var(--onacc);color:var(--acc);display:grid;place-items:center;margin-right:var(--s1)}.lg .ic{width:20px;height:20px}
+/* Ayuda */
+.faq{display:grid;gap:var(--s1);margin:var(--s3) 0 var(--s4)}.scr.rec .faq details{background:#fff;border:0;border-radius:var(--r);padding:0 var(--s2);margin:0}.faq summary{min-height:56px;gap:var(--s2)}.faq details p{margin:0;padding:0 0 var(--s2)}.faq+h4{margin:0 0 var(--s2)}
+/* Accesos rapidos: centrados y mas juntos */
+.scr .body>.q4{grid-template-columns:repeat(4,minmax(0,76px));justify-content:center;gap:var(--s1)}
+/* Home y cuenta: mismo lenguaje que los recorridos */
+.scr.rec.ini{--tint:#f5f0e6}.ini .hb{background:#f7f3ea}.ini .quick span{background:#fff}.scr.ini .vac,.scr.ini .bce{background:#fff;border-color:transparent}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
