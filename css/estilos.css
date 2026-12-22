@@ -255,6 +255,7 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 .scr.ini .grupo>.list,.scr.ini .grupo>.vac{margin:6px 0 var(--s3)}.nar .scr.ini .grupo>.list,.nar .scr.ini .grupo>.vac{margin:0;background:none}
 .bus span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bus{min-width:0}
 .bdg{border-color:var(--fondo)}
+.scr.ini .grupo>.vac{padding:var(--s2)}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
