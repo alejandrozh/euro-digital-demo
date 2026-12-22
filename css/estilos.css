@@ -202,8 +202,8 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 /* Margen lateral de la pantalla: 16. Las tarjetas ya llevan el suyo dentro */
 .phone{--lat:16px}.scr .ab{padding:4px 4px 4px var(--lat)}.scr .ab:has(>.ib){padding-left:4px}.scr .ab .r:not(:has(.ib)){padding-right:12px}.scr .prog{padding-inline:var(--lat)}.scr .body{padding-inline:var(--lat)}.scr .foot{padding-inline:var(--lat)}.scr .hb{padding-inline:var(--lat) 4px}.scr .es,.scr .lm,.scr .otb{padding-inline:var(--lat)}.scr .el{margin-inline:var(--lat)}
 /* Recorridos: fondo arena claro y cards blancas sin borde. Home, cuenta y el otro banco siguen en blanco */
-.scr.rec{background:#f7f3ea;--tint:var(--lime)}
-.scr.rec :is(.body>.list,.body>details,.opt,.ck.caja,.chs button,.busca,.tf){background:#fff;border-color:transparent;border-radius:var(--r)}
+.scr.rec{background:var(--fondo);--tint:var(--lime)}
+.scr.rec :is(.body>.list,.grupo>.list,.body>details,.opt,.ck.caja,.chs button,.busca,.tf){background:#fff;border-color:transparent;border-radius:var(--r)}
 .scr.rec .body>.list:not(.line):not(.fichas){padding:var(--s1) var(--s2)}
 .scr.rec .body>.fichas{background:none;gap:var(--s1)}.fichas>.li{background:#fff;border-radius:var(--r);padding:var(--s2)}
 .scr.rec .body>details{padding:0 var(--s2)}
@@ -219,7 +219,7 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 /* Accesos rapidos: centrados y mas juntos */
 .scr .body>.q4{grid-template-columns:repeat(4,minmax(0,76px));justify-content:center;gap:var(--s1)}
 /* Home y cuenta: mismo lenguaje que los recorridos */
-.scr.rec.ini{--tint:#f5f0e6}.ini .hb{background:#f7f3ea}.ini .quick span{background:#fff}.scr.ini .vac,.scr.ini .bce{background:#fff;border-color:transparent}
+.scr.rec.ini{--tint:#f5f0e6}.ini .hb{background:var(--fondo)}.ini .quick span{background:#fff}.scr.ini .vac,.scr.ini .bce{background:#fff;border-color:transparent}
 /* Aire de las secciones: 24 sobre el titulo tras la card, 16 hasta su card */
 .scr.ini .body>.sec{margin-bottom:0}.scr.ini .body>.sec h3{line-height:24px}.scr.ini .body>.card{margin-bottom:14px}.scr.ini .body>.q4{margin-bottom:var(--s3)}.scr.ini .body>.sec+.list{margin-top:6px}
 /* Entre cards seguidas, 16. Al aceptar, solo cambia la casilla */
@@ -247,6 +247,13 @@ h1,h2,.phone h3,.phone h4,.ab>b,.hr>b,.phone .b,.phone .chs button,.phone .dos b
 /* Cabecera de los recorridos con mas aire; el paso, separado de la ayuda */
 .scr.rec:not(.ini) .ab{min-height:64px;padding-block:var(--s1)}.scr.rec .ab .r{gap:12px}.scr.rec .ab .r>span{color:#6e6860}.scr.rec .prog{padding-top:var(--s1)}
 .scr.rec .body>h3+.list{margin-top:var(--s2)}
+
+/* Logo del euro digital: siempre circulo claro y logo oscuro. Sobre lima, circulo blanco */
+.scr .li .ii.ed,.scr .opt .ii.ed{background:var(--tint);color:var(--txt)}.scr .promo .ii,.scr .es .ii.ed{background:#fff;color:#171717}
+.phone{--fondo:#f7f3ea}
+.scr.rec .grupo>.sec{margin:0;min-height:44px}.scr.rec .grupo>.sec h3{line-height:24px}
+.scr.ini .grupo>.list,.scr.ini .grupo>.vac{margin:6px 0 var(--s3)}.nar .scr.ini .grupo>.list,.nar .scr.ini .grupo>.vac{margin:0;background:none}
+.bus span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.bus{min-width:0}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
