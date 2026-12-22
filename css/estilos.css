@@ -161,6 +161,7 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;vertical-align:t
 #demo button,#demo #dn{font-size:14px}.ck.caja .ln{min-height:24px}
 .fpz{width:88px;height:88px;margin:var(--s3) auto}.fpz .ic{inset:16px;width:56px;height:56px}.fpz .ok2{inset:20px;width:48px;height:48px}
 #menu{color-scheme:light}#menu button{color:#16161d;background:#fff;border-color:#c9c9d2}
+.scr .opt:has(:checked),.scr .ck.caja:has(:checked){background:var(--surf,#fff);border-color:#8fc926;box-shadow:inset 0 0 0 1px #8fc926}
 .rail{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
 .rail button{border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:22px;padding:0 14px;font-size:14px}
 .rail [aria-current]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
